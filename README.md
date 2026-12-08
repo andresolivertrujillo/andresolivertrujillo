@@ -1,73 +1,40 @@
-# Andrés Trujillo
+# Andrés Oliver Trujillo Torres
 
-**Data Analyst en formación | SQL · Power BI · Python · Excel**
+**Software Development Student | Automation & Systems Integration**
 
-Hola, soy Andrés, estudiante de Desarrollo de Software. Vivo en Lima, Perú, y actualmente trabajo como profesor de Matemática y Computación. Mi objetivo profesional es iniciar una carrera en análisis de datos, combinando mi formación tecnológica con el pensamiento lógico, la comunicación y la resolución de problemas.
+Lima, Peru · [LinkedIn](https://www.linkedin.com/in/oliver-trujillo/) · [Español](README.es.md)
 
-## En qué estoy trabajando
+I study software development at ISIL and focus on building software that connects systems and automates business processes. My background in commercial supervision and business operations helps me understand how teams work and where software can help. Teaching mathematics and computing helps me explain technical decisions clearly.
 
-- Desarrollo proyectos de análisis de datos para construir un portafolio práctico.
-- Fortalezco mis conocimientos en **SQL, Excel, Power BI, Python y Pandas**.
-- Estudio **estadística, limpieza de datos, análisis exploratorio y visualización de datos**.
-- Practico cómo convertir datos en hallazgos claros y útiles para la toma de decisiones (*data-driven insights*).
+## Featured projects
 
-## Herramientas y conocimientos
+### [Course and Enrollment Platform](https://github.com/andresolivertrujillo/plataforma-cursos-ei-final)
 
-### Data Analytics — en desarrollo
+An ISIL team project with a public course catalog, student portal, and admin panel connected to a shared REST API. I improved and deployed the Next.js site, reviewed and integrated team pull requests, and documented rendering, deployment, and Lighthouse checks.
 
-- SQL
-- Excel
-- Power BI
-- Python y Pandas
-- Estadística aplicada
-- Visualización y comunicación de datos
+[Public catalog](https://plataforma-cursos-ei-public.vercel.app/cursos) · [Video walkthrough](https://youtu.be/gr0QbwwYKeE) · [Integration pull request](https://github.com/andresolivertrujillo/plataforma-cursos-ei-final/pull/4)
 
-### Desarrollo de software — experiencia académica complementaria
+### [Vocarte](https://github.com/andresolivertrujillo/vocarte-landing-page)
 
-- **Frontend:** React, Next.js y Angular
-- **Backend:** Node.js, Express y C#
-- **Bases de datos:** MongoDB y SQL Server
+A responsive website for an arts school in Ventanilla, Peru. I built the React and TypeScript interface, made workshop information easier to update, integrated WhatsApp contact links, and configured the GitHub Pages deployment.
 
-Mi experiencia académica en desarrollo web complementa mi perfil analítico y me ayuda a comprender cómo se generan, almacenan y presentan los datos.
+[Live site](https://vocarte.pe/)
 
-## Proyectos destacados
+### [Student Portal Prototype](https://github.com/andresolivertrujillo/portal-estudiante-pa3)
 
-### Proyectos de Data Analytics
+An ISIL team project for browsing courses and managing a course selection. I set up the React Router structure, implemented selection with Context API, and integrated my teammates’ work.
 
-Actualmente estoy construyendo los proyectos que formarán parte de mi portafolio de Data Analytics.
+## Technologies used in projects
 
-| Proyecto | Estado |
-| --- | --- |
-| Análisis comercial y dashboard de ventas | En desarrollo |
-| Análisis de clientes con Python | En desarrollo |
-| Análisis operativo de un negocio real | En desarrollo |
+- **Languages** · ![JavaScript](https://img.shields.io/badge/JavaScript-283544?logo=javascript) ![TypeScript](https://img.shields.io/badge/TypeScript-283544?logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-283544?logo=python&logoColor=white) · Java and SQL
+- **Frontend** · ![React](https://img.shields.io/badge/React-283544?logo=react) ![Next.js](https://img.shields.io/badge/Next.js-283544?logo=nextdotjs&logoColor=white) · CSS and Angular in a team project
+- **Backend and databases** · ![Node.js](https://img.shields.io/badge/Node.js-283544?logo=nodedotjs) ![MongoDB](https://img.shields.io/badge/MongoDB-283544?logo=mongodb) · Express in team integration, Jakarta Servlets and SQL Server in coursework
+- **Automation and integrations** · ![Google Apps Script](https://img.shields.io/badge/Apps%20Script-283544?logo=googleappsscript&logoColor=white) · Google Sheets workflows, REST API integration, and Python data extraction
+- **Data and BI** · CSV validation, Excel, and academic Power BI reporting
+- **Development and deployment** · ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-283544?logo=githubactions&logoColor=white) · Git, pull requests, GitHub Pages, Vercel, and Lighthouse
 
-### Proyectos de desarrollo de software
+## Education and career goals
 
-Estos proyectos representan experiencia académica y práctica complementaria a mi objetivo principal en Data Analytics.
+I study software development at ISIL in Peru and earned a modular certificate in Software Development Technologies in 2025. I coordinate technology and automation at Vocarte and teach mathematics and computing.
 
-#### [Plataforma de Gestión de Cursos e Inscripciones](https://github.com/andresolivertrujillo/plataforma-cursos-ei-final)
-
-Aplicación full stack con portal público, portal de estudiantes, panel administrativo, API REST, autenticación y roles.
-
-**Tecnologías:** Next.js, React, Angular, Node.js, Express y MongoDB.
-
-#### [Vocarte Landing Page](https://github.com/andresolivertrujillo/vocarte-landing-page)
-
-Landing page responsive desarrollada para una escuela de arte real ubicada en Ventanilla.
-
-**Tecnologías:** React, TypeScript y Vite.
-
-## Objetivo profesional
-
-Busco una oportunidad junior en **Data Analytics** donde pueda seguir aprendiendo, aportar una base sólida en razonamiento matemático y tecnología, y transformar datos en información comprensible y accionable.
-
-## Contacto
-
-- **LinkedIn:** pendiente de agregar
-- **Correo:** pendiente de agregar
-- **Ubicación:** Lima, Perú
-
----
-
-Gracias por visitar mi perfil. Este espacio se actualizará a medida que complete nuevos proyectos y fortalezca mis habilidades en análisis de datos.
+In 2027, I’m seeking junior roles in software development, business process automation, or systems integration. I’m also building skills in data modeling and reporting. My long-term goal is to become an Applied AI Engineer, with a focus on model integration, AI agents, and retrieval-augmented generation (RAG).
