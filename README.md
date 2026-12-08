@@ -1,6 +1,6 @@
 # Andrés Oliver Trujillo Torres
 
-**Software Development Student | Automation & Systems Integration**
+**Software Development | Automation & Systems Integration**
 
 Lima, Peru · [LinkedIn](https://www.linkedin.com/in/oliver-trujillo/) · [Español](README.es.md)
 
